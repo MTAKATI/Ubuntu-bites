@@ -26,10 +26,7 @@ Dine-In:
 
 Walk in and enjoy a delightful meal in our welcoming restaurant.
 Contact Us
-Address: [Your Restaurant Address]
-Phone: [Your Contact Number]
-Email: info@ubuntubites.com
+Address: 
+Phone: 
+Email: 
 Feedback
-We value your feedback! Let us know about your Ubuntu Bites experience by emailing feedback@ubuntubites.com or reaching out on social media.
-
-Thank you for choosing Ubuntu Bites. Savor the flavors, share the joy!

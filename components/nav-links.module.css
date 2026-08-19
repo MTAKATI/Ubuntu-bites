@@ -1,0 +1,21 @@
+.link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+  display: inline-block;
+}
+
+.link:hover {
+  color: #f9b331;
+}
+
+.link:focus {
+  outline: none;
+}
+
+.active {
+  color: #f9b331;
+  font-weight: 600;
+}
